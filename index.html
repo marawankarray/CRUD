@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CRUDS.js</title>
+    <link rel="stylesheet" href="style/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<body>
+
+ <div class="CRUD">
+    
+    <div class="head">
+        <h2>cruds</h2>
+        <p>product management system</p>
+    </div>
+    <div class="input">
+        <input type="text"  placeholder="product" id="title">
+        <div class="price">
+            <input  onkeyup="gettotal()"  type="number"  placeholder="price" id="price">
+            <input  onkeyup="gettotal()" type="number"  placeholder="taxes" id="taxes">
+            <input  onkeyup="gettotal()" type="number"  placeholder="ads" id="ads">
+            <input  onkeyup="gettotal()"  type="number"  placeholder="discount" id="discount">
+            <small  onkeyup="gettotal()" id="total"></small>
+        </div>
+        <input type="number" name="" id="count" placeholder="count">
+        <input type="text" name="" id="category" placeholder="category">
+        <button id="submit">create</button>
+        <input type="text" onkeyup="searchdata(this.value)" placeholder="search" id="search">
+    </div>
+    <div class="output"></div>
+
+    <div class="btnsearch">
+        <button id="searchtitle"  onclick="getsearch(this.id)">search by title</button>
+        <button id="searchcategory" onclick="getsearch(this.id)">search by category</button>
+       
+    </div>
+    <div id="deletedata"></div>
+   
+  <table >
+        <tr>
+            <th>id</th>
+            <th>Title</th>
+            <th>price</th>
+            <th>taxes</th>
+            <th>ads</th>
+            <th>discount</th>
+            <th>total</th>
+            <th>category</th>
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+
+        <tbody id="tbody">
+            <tr>
+                
+            </tr>
+        </tbody>
+    </table>
+    
+
+
+ </div>  
+  
+    <script src="main.js" ></script>
+
+</body>
+</html>
